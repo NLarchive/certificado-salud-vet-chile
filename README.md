@@ -4,6 +4,8 @@ Aplicación web autocontenida en `index.html`, sin dependencias externas ni serv
 
 Descarga [`index.html`](index.html) y ábrelo en un navegador moderno. Puedes usarlo sin conexión.
 
+**Demo web (publicación pendiente)** — [Certificado de Salud Veterinario en NLarchive](https://www.nlarchive.cl/demos/certificado/)
+
 ## Qué resuelve
 
 Completar manualmente el formulario y sus anexos puede dar lugar a errores de transcripción, inconsistencias entre fechas y confusión entre tipos de vacunas por componente. La herramienta centraliza el llenado y actualiza en tiempo real la vista previa del documento.
