@@ -27,20 +27,21 @@ Completar manualmente el formulario y sus anexos puede dar lugar a errores de tr
 - Distingue el tipo de cada antígeno en vacunas mixtas y permite cargar vacunas por protocolo o producto comercial.
 - Advierte sobre registros cancelados o caducados identificados en las fuentes consultadas y permite ingresar manualmente productos fuera del catálogo.
 
-### Firma, timbre e impresión
+### Preparado para firma manuscrita o Firma Electrónica Avanzada (FEA)
 
-- Admite imágenes PNG, JPG y WebP de firma y timbre. El navegador aclara el fondo mediante HTML Canvas y permite ajustar el tamaño del 40 % al 200 %.
+- El PDF se genera con el recuadro de firma en blanco. La aplicación funciona sin pedir claves privadas.
+- Imprime el documento para agregar firma manuscrita y timbre físico. Para una presentación digital con FEA, guarda el PDF, fírmalo externamente con un certificado digital de un prestador acreditado según la [Ley N.° 19.799](https://www.bcn.cl/leychile/navegar?idLey=19799) y sigue los requisitos vigentes de [Cero Filas del SAG](https://cerofilas.sag.gob.cl/).
 - Permite imprimir en Carta o A4 con páginas 1 y 2 verticales y el anexo horizontal.
 
 ### Casos y perfiles JSON
 
 - Importa casos desde un archivo o texto JSON, con una plantilla disponible en **Importar JSON**.
-- Descarga el caso con **Exportar JSON**. La imagen de firma y timbre se carga por separado.
+- Descarga el caso con **Exportar JSON**.
 - Importa [`vet-data.json`](vet-data.json) como plantilla editable para los datos del profesional. Los borradores se guardan automáticamente en `localStorage`.
 
 ## Privacidad y arquitectura
 
-El HTML contiene los estilos, el código y los catálogos. El navegador procesa localmente los datos del tutor, de la mascota, de vacunación y de firma. La aplicación carece de backend, cookies de seguimiento y llamadas a API de terceros.
+El HTML contiene los estilos, el código y los catálogos. El navegador procesa localmente los datos del tutor, de la mascota y de vacunación. La aplicación carece de backend, cookies de seguimiento y llamadas a API de terceros.
 
 ## Fuentes de referencia
 
