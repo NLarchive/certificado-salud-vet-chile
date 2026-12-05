@@ -1,0 +1,11 @@
+{
+  "fields": {
+    "vetAddress": "",
+    "vetComuna": "",
+    "vetEmail": "",
+    "vetName": "",
+    "vetPhone": "",
+    "vetRegion": "",
+    "vetRut": ""
+  }
+}
